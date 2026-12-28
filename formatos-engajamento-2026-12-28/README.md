@@ -9,13 +9,13 @@ Objetivo: identificar mecanismos narrativos de engajamento comprovados empiricam
 | # | Conselheiro | Arquivo | Estado |
 |---|-------------|---------|--------|
 | 1 | ChatGPT | [01-chatgpt.md](01-chatgpt.md) | completo |
-| 2 | Claude | 02-claude.md | pendente — limite gratuito até 17:10 de 2026-12-28, retomada agendada |
+| 2 | Claude | 02-claude.md | completo — retomado às 17:36 e concluído às 17:41 de 2026-12-28, com relatório anexado íntegro |
 | 3 | Gemini | [03-gemini.md](03-gemini.md) | completo — primeira geração interrompida por erro da plataforma na seção 8.4; regenerado com um "Tentar de novo" |
 | 4 | Qwen | [04-qwen.md](04-qwen.md) | completo |
 | 5 | Grok | [05-grok.md](05-grok.md) | completo |
 | 6 | DeepSeek | [06-deepseek.md](06-deepseek.md) | completo |
 
-Consolidação do Paulo Baguí (Muse) sobre os cinco pareceres completos, com avaliação de evidência por conselheiro e verificação das métricas das referências: [consolidacao-muse.md](consolidacao-muse.md). Será revisitada quando o parecer do Claude entrar.
+Consolidação do Paulo Baguí (Muse) sobre os cinco pareceres completos, com avaliação de evidência por conselheiro e verificação das métricas das referências: [consolidacao-muse.md](consolidacao-muse.md). Parecer do Claude entrou depois; ver consolidação 3 e adendo.
 
 Consolidação do ChatGPT: [consolidacao-chatgpt.md](consolidacao-chatgpt.md). Avaliação do Paulo Baguí (Muse) sobre ela, com emendas: [consolidacao-2-muse.md](consolidacao-2-muse.md).
 
