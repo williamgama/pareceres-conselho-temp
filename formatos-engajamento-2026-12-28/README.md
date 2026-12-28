@@ -23,4 +23,6 @@ Consolidação 3 do Paulo Baguí (Muse), com as decisões do William (três terr
 
 Adendo do Claude após atualização de contexto (delta): [adendo-claude.md](adendo-claude.md).
 
+Consolidação 4 do Paulo Baguí (Muse), fechamento com o parecer e o adendo do Claude: [consolidacao-4-muse.md](consolidacao-4-muse.md).
+
 Cada arquivo traz o parecer integral do conselheiro, identificado no cabeçalho. Métricas citadas pelos conselheiros são da consulta deles em 2026-12-28 e ainda serão cruzadas com os dados internos do Gama Content Intelligence antes de virarem decisão.
