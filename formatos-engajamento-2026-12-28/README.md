@@ -12,7 +12,7 @@ Objetivo: identificar mecanismos narrativos de engajamento comprovados empiricam
 | 2 | Claude | 02-claude.md | pendente — limite gratuito até 17:10 de 2026-12-28, retomada agendada |
 | 3 | Gemini | 03-gemini.md | completo, arquivo em publicação — primeira geração interrompida por erro da plataforma na seção 8.4; regenerado com um "Tentar de novo" |
 | 4 | Qwen | [04-qwen.md](04-qwen.md) | completo |
-| 5 | Grok | 05-grok.md | completo, arquivo em publicação |
+| 5 | Grok | [05-grok.md](05-grok.md) | completo |
 | 6 | DeepSeek | 06-deepseek.md | completo, arquivo em publicação |
 
 Cada arquivo traz o parecer integral do conselheiro, identificado no cabeçalho. Métricas citadas pelos conselheiros são da consulta deles em 2026-12-28 e ainda serão cruzadas com os dados internos do Gama Content Intelligence antes de virarem decisão.
