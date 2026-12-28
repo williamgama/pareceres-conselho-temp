@@ -21,4 +21,6 @@ Consolidação do ChatGPT: [consolidacao-chatgpt.md](consolidacao-chatgpt.md). A
 
 Consolidação 3 do Paulo Baguí (Muse), com as decisões do William (três territórios vivos, nada absorvido): [consolidacao-3-muse.md](consolidacao-3-muse.md). Consolidação 2 do ChatGPT: [consolidacao-2-chatgpt.md](consolidacao-2-chatgpt.md).
 
+Adendo do Claude após atualização de contexto (delta): [adendo-claude.md](adendo-claude.md).
+
 Cada arquivo traz o parecer integral do conselheiro, identificado no cabeçalho. Métricas citadas pelos conselheiros são da consulta deles em 2026-12-28 e ainda serão cruzadas com os dados internos do Gama Content Intelligence antes de virarem decisão.
