@@ -15,4 +15,6 @@ Objetivo: identificar mecanismos narrativos de engajamento comprovados empiricam
 | 5 | Grok | [05-grok.md](05-grok.md) | completo |
 | 6 | DeepSeek | [06-deepseek.md](06-deepseek.md) | completo |
 
+Consolidação do Paulo Baguí (Muse) sobre os cinco pareceres completos, com avaliação de evidência por conselheiro e verificação das métricas das referências: [consolidacao-muse.md](consolidacao-muse.md). Será revisitada quando o parecer do Claude entrar.
+
 Cada arquivo traz o parecer integral do conselheiro, identificado no cabeçalho. Métricas citadas pelos conselheiros são da consulta deles em 2026-12-28 e ainda serão cruzadas com os dados internos do Gama Content Intelligence antes de virarem decisão.
