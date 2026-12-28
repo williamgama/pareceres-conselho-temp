@@ -25,4 +25,6 @@ Adendo do Claude após atualização de contexto (delta): [adendo-claude.md](ade
 
 Consolidação 4 do Paulo Baguí (Muse), fechamento com o parecer e o adendo do Claude: [consolidacao-4-muse.md](consolidacao-4-muse.md).
 
+**Consolidação final:** [consolidacao-final-chatgpt.md](consolidacao-final-chatgpt.md) — avaliação dos seis conselheiros, adendo Claude, consolidação 4 do Muse e decisões do William. Referência operacional desta rodada, preservando os pareceres originais.
+
 Cada arquivo traz o parecer integral do conselheiro, identificado no cabeçalho. Métricas citadas pelos conselheiros são da consulta deles em 2026-12-28 e ainda serão cruzadas com os dados internos do Gama Content Intelligence antes de virarem decisão.
