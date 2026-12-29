@@ -1,0 +1,2 @@
+# Parecer DeepSeek — extração integral pendente
+Status 2026-12-29: concluído (https://chat.deepseek.com/a/chat/s/94a21cf8-4bb4-4d8f-8dd0-69ed666914da), 29 páginas. Limitação: declarou GitHub 404, NÃO avaliou as 12 pautas 1 a 1. Integral não recuperado: login iPhone. Resumo: animal que sobreviveu a tudo (estreia), floresta que come pássaros, último dia de cidade, expedição desaparecida etc. Inconsistência interna P10-P12 registrada.
