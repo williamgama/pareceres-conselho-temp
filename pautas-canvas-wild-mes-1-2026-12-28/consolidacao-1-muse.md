@@ -38,3 +38,11 @@ Reservas: 11. Tarrare, o homem que comia tudo. 12. O T. rex que a pintura errou.
 2. **Santa Elina** — Brasil, mistério científico real, diferencia de canais gringos.
 3. **Últimos mamutes/pirâmides** — paradoxo instantâneo, imagem icônica, internacionaliza fácil.
 Decisão final só após integrais Qwen/Grok/DeepSeek/Claude e rodada de avaliação da consolidação.
+
+## Revisão 2026-12-29 — integrais Qwen/Grok/DeepSeek/Claude incorporados
+Base agora integral dos cinco + Muse + ChatGPT. Mudanças de peso:
+- **Claude sobe o peso da variedade**: grade dele sai da paleontologia (Floresta Intocada estreia, Luzia, Turner/céus, Amazônia invertida) e descarta 02/07 para o canal 1 e 04 do mês 1. Estreia Floresta Intocada entra como candidata real de estreia — única com demanda medida em português segundo ele (BBC News Brasil 1,5M; canal 15,9 mil com 376 mil — dados do ChatGPT, não verificados por ele; ressalva dele: se 1,5M for só distribuição do veículo, Luzia vira estreia). Ranking revisado: Floresta Intocada entra no top 3 de estreia, disputando com peixes/fundo e Santa Elina; decisão exige verificar a fonte BBC.
+- **Qwen integral confirma**: Santa Elina estreia defendida com método (evidência física + mistério sem conspiração), grade congela e ficha GCI exige imagens originais antes de arte IA. Tarrare/Dyatlov/Antikythera mantêm teste de marca ampla.
+- **Grok integral confirma**: onças estreia dele, mas evidência de cooperação específica segue mais fraca que a de bioma; paleotocas ganham fundamento (Nature 2025) e sobem como oportunidade inédita. Alerta dele: validar capacidade real antes de travar 12 — reforça começar em 8.
+- **DeepSeek integral**: sem avaliação 1 a 1, grade própria P1 animal que sobreviveu; ritual de abertura "Pinte este quadro" é contribuição de marca aproveitável independente da pauta.
+Ranking 8+2+2 mantido, com Floresta Intocada substituindo "pintura que piora" na posição 8 e esta indo para reserva no lugar do T. rex; estreias finais: peixes/fundo, Santa Elina, Floresta Intocada (condicionada à verificação BBC).
